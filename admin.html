@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>لوحة الأدمن | Brokers West</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=Tajawal:wght@400;500;700&display=swap">
+<style>
+:root{--iv:#fffdf8;--cr:#fbf5e6;--ink:#2b2110;--tx:#4a3f2a;--mu:#75653f;--ln:#e8dcbc;--g:#8f6a1c;--gb:#c9a24a;--gr:linear-gradient(135deg,#b8902f,#e8cd80 50%,#b8902f);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--iv);color:var(--tx);font:500 17px/1.9 Tajawal,Tahoma,sans-serif}
+h1,h2,h3{font-family:'Reem Kufi',Cairo,Tahoma,sans-serif;color:var(--ink);margin:0;line-height:1.45;font-weight:700}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gb);outline-offset:2px}
+.w{max-width:1080px;margin:0 auto;padding:0 22px}
+.top{background:var(--gr);color:var(--ink);font-size:14px;font-weight:700}
+.top .w{display:flex;justify-content:space-between;gap:12px;padding-top:6px;padding-bottom:6px;flex-wrap:wrap}
+.bar{background:#fff;border-bottom:1px solid var(--ln)}
+.bar .w{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:12px;padding-bottom:12px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.logo svg{width:52px;height:30px;color:var(--g);flex:none}
+.logo b{display:block;font:800 21px/1.1 Cairo,sans-serif;letter-spacing:.12em}
+.logo b i{font-style:normal;color:var(--g)}
+.logo small{display:block;font:500 9px/1.3 Tajawal,sans-serif;letter-spacing:.22em;color:var(--mu)}
+.bar nav{display:flex;gap:24px;font-weight:700;font-size:16px}
+.bar nav a{text-decoration:none}
+.bar nav a:hover{color:var(--g)}
+@media(max-width:700px){.bar nav{display:none}}
+.btn{display:inline-block;font:600 15px/1.4 Tajawal,sans-serif;text-decoration:none;padding:9px 24px;border-radius:3px;border:1px solid #b8902f;background:var(--gr);color:var(--ink);cursor:pointer}
+.btn.o{background:transparent;border-color:var(--gb)}
+.hero{background:radial-gradient(800px 420px at 0% 0%,#f6ebcb,transparent 65%),linear-gradient(180deg,var(--iv),var(--cr))}
+.hg{display:grid;gap:28px;align-items:center;grid-template-columns:1.2fr .8fr;padding-top:54px;padding-bottom:64px}
+.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.3}
+.hero h1::after{content:"";display:block;width:96px;height:3px;margin-top:20px;background:var(--gr)}
+.hero p{max-width:30em;margin:18px 0 26px}
+.hero .btns{display:flex;gap:10px;flex-wrap:wrap}
+.art svg{display:block;width:100%;max-width:320px;margin:0 auto}
+@media(max-width:760px){.hg{grid-template-columns:1fr;padding-top:34px}.art{order:-1}.art svg{max-width:210px}}
+.srch{position:relative;margin-top:-32px;background:#fff;border:1px solid var(--ln);border-top:3px solid var(--gb);box-shadow:0 20px 44px rgba(168,129,42,.18);padding:16px;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));align-items:end}
+label{display:block;font-size:15px;color:var(--mu);line-height:1.6}
+select,input,textarea{width:100%;font:inherit;font-size:16px;line-height:1.4;padding:6px 10px;height:40px;border:1px solid var(--ln);border-radius:2px;background:#fffdf9;color:var(--ink)}
+textarea{height:auto}
+section{padding:72px 0}
+.alt{background:var(--cr)}
+.hd{margin-bottom:34px}
+.hd h2{font-size:clamp(26px,4vw,38px)}
+.hd h2::after{content:"";display:block;width:64px;height:3px;margin-top:12px;background:var(--gr)}
+.hd p{margin:8px 0 0;color:var(--mu)}
+.grid{display:grid;gap:26px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.c{background:#fff;border:1px solid var(--ln);padding:10px 10px 0;box-shadow:0 12px 30px rgba(168,129,42,.1)}
+.c[hidden]{display:none}
+.ph{position:relative;aspect-ratio:4/3.4;border-radius:999px 999px 0 0;overflow:hidden;background:linear-gradient(160deg,#7e5d17,#c9a24a 58%,#efd9a0)}
+.ph i{position:absolute;bottom:0;background:rgba(255,255,255,.26);border-top:2px solid rgba(255,255,255,.6)}
+.tg{position:absolute;top:14px;left:50%;transform:translateX(-50%);background:#fff;color:var(--ink);border:1px solid var(--gb);font-size:13px;font-weight:700;padding:0 14px}
+.cb{padding:16px 10px 18px}
+.cb h3{font-size:22px}
+.mt{color:var(--mu);font-size:15px;margin:2px 0 10px}
+.sp{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;border:1px solid var(--ln);background:var(--cr);font-size:13px;line-height:1.5;color:var(--mu);margin-bottom:12px}
+.sp div{padding:6px 2px;border-left:1px solid var(--ln)}.sp div:last-child{border-left:0}
+.sp b{display:block;color:var(--ink);font-size:17px}
+.pr{font:800 21px Cairo,sans-serif;color:var(--g);border-top:1px solid var(--ln);padding-top:8px;margin-bottom:10px}
+.cb .btn{display:block;text-align:center;padding:8px 14px}
+.mo{text-align:center;margin-top:30px}
+.sv{display:grid;gap:0;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));background:#fff;border:1px solid var(--ln)}
+.sv div{padding:24px 22px;border-top:3px solid var(--gb);border-left:1px solid var(--ln)}
+.sv h3{font-size:21px;margin-bottom:4px}
+.sv p{margin:0;color:var(--mu);font-size:16px}
+.ct{display:grid;gap:36px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));align-items:start}
+.fm{display:grid;gap:10px}
+.inf p{margin:0 0 10px}.inf b{color:var(--ink)}
+footer{background:linear-gradient(180deg,var(--iv),#f6ebcb);border-top:3px solid var(--gb);text-align:center;font-size:14px;padding:26px 0}
+
+.empty{grid-column:1/-1;text-align:center;color:var(--mu);padding:30px 0}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.cb .btn{width:100%}.cb .btn+.btn{margin-top:8px}
+#md{position:fixed;inset:0;background:rgba(24,16,4,.78);display:none;justify-content:center;align-items:flex-start;overflow:auto;z-index:50;padding:calc(16px + env(safe-area-inset-top,0px)) 16px calc(16px + env(safe-area-inset-bottom,0px))}
+#md.on{display:flex}
+.box{background:#fff;width:100%;max-width:640px;border-top:3px solid var(--gb);position:relative}
+.box .in{padding:20px}
+.box .none{height:200px;background:linear-gradient(160deg,#7e5d17,#c9a24a 58%,#efd9a0)}
+.x{position:absolute;top:12px;left:12px;z-index:2;width:34px;height:34px;padding:0;border-radius:50%;background:#fff;color:var(--ink);border:1px solid var(--gb);font:400 20px/1 Tajawal,sans-serif;cursor:pointer}
+#mi{width:100%;max-height:340px;object-fit:cover;display:block}
+.th{display:flex;gap:6px;padding:8px;overflow-x:auto;background:var(--cr)}
+.th img{width:64px;height:48px;object-fit:cover;cursor:pointer;border:1px solid var(--ln);flex:none}
+.det{margin:14px 0;border:1px solid var(--ln)}
+.det div{display:flex;justify-content:space-between;gap:12px;padding:8px 14px;border-bottom:1px solid var(--ln)}
+.det div:last-child{border-bottom:0}.det span{color:var(--mu)}
+.feat{margin:8px 0 16px;padding:0 20px 0 0;columns:2}
+.box .btn{display:block;text-align:center;margin-top:12px}
+</style>
+<style>.panel{max-width:640px;margin:30px auto;padding:0 18px}.row{display:grid;gap:10px;grid-template-columns:1fr 1fr}.row>div{min-width:0}textarea{height:auto}.li{display:flex;justify-content:space-between;align-items:center;gap:10px;border:1px solid var(--ln);padding:8px 12px;margin-top:8px;background:#fff}.li button{width:auto;margin:0;padding:6px 16px}[hidden]{display:none!important}#st2{color:var(--g);font-weight:700;min-height:1.6em;margin-top:12px}#vs{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:10px}.stt{border:1px solid var(--ln);background:#fff;border-top:3px solid var(--gb);padding:10px;text-align:center}.stt b{display:block;font:800 26px/1.3 Cairo,sans-serif;color:var(--g)}.stt span{font-size:14px;color:var(--mu)}</style></head>
+<body><div class="panel"><h2>لوحة الأدمن</h2>
+<form id="lf" class="fm"><div><label for="em">الإيميل</label><input id="em" type="email" autocomplete="username" required></div><div><label for="pw">كلمة السر</label><input id="pw" type="password" autocomplete="current-password" required></div><button type="submit" class="btn">دخول</button></form>
+<div id="ad" hidden>
+<div class="li"><span id="who"></span><button type="button" id="out" class="btn o">خروج</button></div>
+<h3 style="margin:18px 0 0">زوار الموقع</h3><div id="vs"></div>
+<h3 id="ft" style="margin:18px 0 8px">إضافة عقار</h3>
+<form id="nf" class="fm">
+<div class="row"><div><label for="o">نوع العرض</label><select id="o"><option>للبيع</option><option>للإيجار</option></select></div><div><label for="ty">نوع العقار</label><select id="ty"></select></div></div>
+<div class="row"><div><label for="ar">المنطقة</label><select id="ar"></select><input id="ao" hidden maxlength="60" placeholder="اكتب اسم المنطقة" style="margin-top:6px"></div><div><label for="pr">السعر</label><input id="pr" placeholder="٤٫٢ مليون ج.م"></div></div>
+<div><label for="ti">العنوان</label><input id="ti" required placeholder="شقة ٣ غرف نوم"></div>
+<div><label for="lo">الموقع</label><input id="lo" placeholder="التجمع الخامس · الدور الرابع"></div>
+<div class="row"><div><label for="sz">المساحة م²</label><input id="sz" type="number" inputmode="numeric"></div><div><label for="bd">غرف النوم</label><input id="bd" type="number" inputmode="numeric"></div></div>
+<div><label for="ba">الحمامات</label><input id="ba" type="number" inputmode="numeric"></div>
+<div><label for="de">الوصف</label><textarea id="de" rows="3"></textarea></div>
+<div><label for="sp">تفاصيل (سطر لكل بند، مثال: الدور: الرابع)</label><textarea id="sp" rows="3"></textarea></div>
+<div><label for="fe">المميزات (مفصولة بفاصلة)</label><input id="fe"></div>
+<div id="ep"></div>
+<div><label for="im">الصور</label><input id="im" type="file" accept="image/*" multiple></div>
+<button type="submit" class="btn" id="sbt">نشر</button><button type="button" class="btn o" id="cx" hidden>إلغاء التعديل</button></form>
+<h3 style="margin:24px 0 4px">العقارات المنشورة</h3><div id="ls"></div></div>
+<div id="st2" role="status"></div></div>
+<script src="config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script>
+var C=window.CFG,sb=window.supabase.createClient(C.SUPABASE_URL,C.SUPABASE_KEY),$=function(i){return document.getElementById(i)};
+function msg(t){$('st2').textContent=t}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function fill(id,a){$(id).innerHTML=a.map(function(x){return'<option>'+esc(x)+'</option>'}).join('')}
+fill('ty',C.TYPES);fill('ar',C.AREAS);
+$('ar').insertAdjacentHTML('beforeend','<option value="__o">أخرى</option>');
+function togA(){var o=$('ar').value==='__o';$('ao').hidden=!o;$('ao').required=o;if(o)$('ao').focus()}
+function setA(v){var s=$('ar'),ok=[].some.call(s.options,function(x){return x.value===v&&v!=='__o'});if(ok||!v){s.value=v||s.options[0].value;$('ao').value=''}else{s.value='__o';$('ao').value=v}togA()}
+function getA(){return $('ar').value==='__o'?$('ao').value.trim():$('ar').value}
+$('ar').onchange=togA;
+function gate(u){
+if(!u){$('lf').hidden=false;$('ad').hidden=true;return}
+sb.rpc('is_admin').then(function(r){
+if(r.data===true){$('lf').hidden=true;$('ad').hidden=false;$('who').textContent=u.email;list();stats()}
+else{msg('هذا الحساب ليس أدمن.');sb.auth.signOut().then(function(){gate(null)})}})}
+sb.auth.getSession().then(function(r){gate(r.data.session&&r.data.session.user)});
+$('lf').onsubmit=function(e){e.preventDefault();msg('');
+sb.auth.signInWithPassword({email:$('em').value.trim(),password:$('pw').value}).then(function(r){
+if(r.error){msg('الخطأ: '+r.error.message);return}gate(r.data.user)})};
+$('out').onclick=function(){sb.auth.signOut().then(function(){gate(null)})};
+function shrink(f){return new Promise(function(res,rej){var im=new Image(),u=URL.createObjectURL(f);
+im.onload=function(){var k=Math.min(1,1600/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);c.toBlob(function(b){b?res(b):rej()},'image/jpeg',.82)};
+im.onerror=rej;im.src=u})}
+function up(f){return shrink(f).then(function(b){var p=crypto.randomUUID()+'.jpg';
+return sb.storage.from('photos').upload(p,b,{contentType:'image/jpeg'}).then(function(r){if(r.error)throw r.error;return sb.storage.from('photos').getPublicUrl(p).data.publicUrl})})}
+var eid=null,keep=[],LS={};
+function draw(){$('ep').innerHTML=keep.map(function(u,i){return'<span style="position:relative;display:inline-block;margin:0 0 8px 8px"><img src="'+esc(u)+'" alt="" style="width:64px;height:64px;object-fit:cover;border:1px solid var(--ln)"><button type="button" data-r="'+i+'" aria-label="حذف الصورة" style="position:absolute;top:-6px;left:-6px;width:22px;height:22px;padding:0;border-radius:50%;border:0;background:#7e5d17;color:#fff;cursor:pointer;line-height:1">×</button></span>'}).join('');
+[].forEach.call($('ep').querySelectorAll('button'),function(b){b.onclick=function(){keep.splice(+b.dataset.r,1);draw()}})}
+function rst(){eid=null;keep=[];$('nf').reset();togA();$('ft').textContent='إضافة عقار';$('sbt').textContent='نشر';$('cx').hidden=true;draw()}
+function edit(x){eid=x.id;keep=(x.photos||[]).slice();
+$('o').value=x.offer||'';$('ty').value=x.type||'';setA(x.area||'');$('pr').value=x.price||'';$('ti').value=x.title||'';$('lo').value=x.location||'';
+$('sz').value=x.size==null?'':x.size;$('bd').value=x.beds==null?'':x.beds;$('ba').value=x.baths==null?'':x.baths;
+$('de').value=x.descr||'';$('sp').value=x.specs||'';$('fe').value=x.features||'';$('im').value='';
+$('ft').textContent='تعديل عقار';$('sbt').textContent='حفظ التعديلات';$('cx').hidden=false;draw();msg('');$('ft').scrollIntoView()}
+$('cx').onclick=function(){rst();msg('')};
+$('nf').onsubmit=function(e){e.preventDefault();msg('جارٍ رفع الصور والحفظ...');
+var n=function(i){return $(i).value.trim()};
+Promise.all([].slice.call($('im').files).map(up)).then(function(ph){
+var row={offer:$('o').value,type:$('ty').value,area:getA(),title:n('ti'),location:n('lo'),size:n('sz')||null,beds:n('bd')||null,baths:n('ba')||null,price:n('pr'),descr:n('de'),specs:$('sp').value.trim(),features:n('fe'),photos:keep.concat(ph)};
+if(!eid)return sb.from('listings').insert(row);
+return sb.from('listings').update(row).eq('id',eid).select().then(function(r){if(!r.error&&(!r.data||!r.data.length))r.error={message:'لم يتم الحفظ. صلاحية التعديل ناقصة في Supabase.'};return r})})
+.then(function(r){if(r.error)throw r.error;var was=eid;rst();msg(was?'تم حفظ التعديلات.':'تم النشر.');list()})
+.catch(function(e){msg('الخطأ: '+((e&&(e.message||e.error_description))||JSON.stringify(e)))})};
+function list(){sb.from('listings').select('*').order('created_at',{ascending:false}).then(function(r){
+var d=r.data||[];LS={};d.forEach(function(x){LS[x.id]=x});
+$('ls').innerHTML=d.map(function(x){return'<div class="li"><span>'+esc(x.title)+' · '+esc(x.offer)+' · '+esc(x.price)+'</span><span style="display:flex;gap:6px"><button type="button" class="btn o" data-e="'+esc(x.id)+'">تعديل</button><button type="button" class="btn o" data-id="'+esc(x.id)+'">حذف</button></span></div>'}).join('')||'<p>لا توجد عقارات.</p>';
+[].forEach.call($('ls').querySelectorAll('button'),function(b){
+if(b.dataset.e){b.onclick=function(){edit(LS[b.dataset.e])}}
+else{b.onclick=function(){if(!confirm('تأكيد الحذف؟'))return;sb.from('listings').delete().eq('id',b.dataset.id).then(function(){if(eid===b.dataset.id)rst();list()})}}})})}
+function stats(){sb.rpc('visit_stats').then(function(r){var d=r.data;
+if(r.error||!d){$('vs').innerHTML='<p style="grid-column:1/-1;margin:0;color:var(--mu)">عداد الزيارات لم يتم إعداده بعد. شغّل ملف visits.sql في Supabase ثم حدّث الصفحة.</p>';return}
+var f=function(n){return Number(n||0).toLocaleString('en-US')};
+$('vs').innerHTML=[['إجمالي الزيارات',d.total],['عدد الزوار (بدون تكرار)',d.unique],['زيارات اليوم',d.today],['آخر ٧ أيام',d.week]].map(function(x){return'<div class="stt"><b>'+f(x[1])+'</b><span>'+x[0]+'</span></div>'}).join('')})}
+</script></body></html>
